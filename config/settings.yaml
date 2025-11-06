@@ -1,0 +1,22 @@
+project:
+  name: Quantify AI
+  timezone: UTC
+
+data:
+  sample_dir: data/sample
+
+backtest:
+  default_cash: 100000
+  commission: 0.0005    # 单边万5
+  slippage: 0.0002      # 2bp 假设
+
+risk:
+  max_position_pct: 1.0 # 允许满仓（示例）
+  stop_loss_pct: 0.1
+  take_profit_pct: 0.2
+
+llm:
+  provider: env          # env | qwen | openai | mock
+  model: qwen-turbo
+  temperature: 0.0
+
